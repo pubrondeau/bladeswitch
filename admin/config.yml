@@ -2,7 +2,7 @@
 
 backend:
   name: github
-  repo: YOUR_USER/REPO # @TODO: replace with your own repo!
+  repo: pubrondeau/bladeswitch
 
 media_folder: /media
 # public_folder: /media
